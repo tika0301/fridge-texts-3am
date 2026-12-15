@@ -1,13 +1,13 @@
 """The Fridge Texts at 3AM — one-liner entry.
 
-Final line is 137 characters (limit: 160).
+Final line is 126 characters (limit: 160).
 """
 
 from pathlib import Path
 
 LINE = (
-    "hey. it's 3am and you're eating shredded cheese straight from the bag "
-    "again. i won't tell the stove, but blink twice if you need a plate."
+    "3am. third handful of shredded cheese, no plate, door still open. "
+    "i'm not judging, i'm just cold and emotionally involved now."
 )
 
 
